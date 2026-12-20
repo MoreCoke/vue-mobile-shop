@@ -1,9 +1,9 @@
 'use strict'
-const merge = require('webpack-merge')
 const prodEnv = require('./prod.env')
 
-module.exports = merge(prodEnv, {
+module.exports = {
+  ...prodEnv,
   NODE_ENV: '"development"',
   APIPATH:'"https://vue-course-api.hexschool.io/"',
   CUSTOMPATH:'"morecoke"',
-})
+}
