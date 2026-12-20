@@ -5,7 +5,7 @@ import Login from '@/components/pages/Login';
 import Guest from '@/components/pages/Guest';
 import Admin from '@/components/pages/Admin';
 //訪客組件
-import GuestHome from '@/components/guests/GuestHome';
+import GuestHome from '@/components/guests/guestHome';
 import GuestProductList from "@/components/guests/GuestProductList";
 import GuestProductDetail from "@/components/guests/GuestProductDetail";
 import GuestOrder from "@/components/guests/GuestOrder";
